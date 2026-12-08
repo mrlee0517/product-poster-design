@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品海报设计"
+  short_description: "从排版稿提取文案与布局，结合视觉参考和产品实拍图，逐张生成海报或提示词。"
+  default_prompt: "使用 $product-poster-design 读取这次上传的排版稿，按各页文案、视觉参考和单独上传的产品图，分别设计产品海报。"
